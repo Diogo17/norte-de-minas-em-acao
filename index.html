@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Apoie o Norte de Minas em Ação</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="container">
+    <header class="glass-panel">
+      <h1>NORTE DE MINAS EM AÇÃO</h1>
+      <h2>Juntos por um Norte de Minas mais forte!</h2>
+      <p>Adicione sua foto, gere seu Story e mostre seu apoio.</p>
+    </header>
+
+    <main>
+      <!-- Step 1: Upload Photo -->
+      <section id="upload-section" class="glass-panel">
+        <h3>1. Adicione sua foto</h3>
+        <div class="upload-area">
+          <label for="photo-upload" class="btn-upload">
+            📷 Escolher foto
+          </label>
+          <input type="file" id="photo-upload" accept="image/jpeg, image/png, image/webp" style="display: none;">
+          <small class="privacy-notice">Sua foto é processada no navegador e não precisa ser enviada para um servidor.</small>
+        </div>
+      </section>
+
+      <div class="two-columns">
+        <!-- Step 2: Editor -->
+        <section id="editor-section" class="glass-panel" style="display: none;">
+          <h3>2. Pré-visualização</h3>
+          <div class="canvas-container">
+            <canvas id="editor-canvas"></canvas>
+          </div>
+          
+          <div class="editor-controls" id="editor-controls">
+            <button class="btn-icon" id="btn-zoom-out">➖ Zoom -</button>
+            <button class="btn-icon" id="btn-zoom-in">➕ Zoom +</button>
+            <button class="btn-icon" id="btn-reset">🔄 Redefinir</button>
+          </div>
+          <p style="text-align: center; font-size: 0.85rem; color: #666; margin-top: 10px;">
+            Você pode arrastar a foto para reposicionar. No celular, use dois dedos para dar zoom.
+          </p>
+        </section>
+
+        <!-- Generate Actions -->
+        <section id="actions-section" class="glass-panel" style="display: none; align-items: center; justify-content: center;">
+          <div style="width: 100%;">
+            <button class="btn-primary" id="btn-generate">✨ GERAR MEU STORY</button>
+          </div>
+        </section>
+      </div>
+
+      <!-- Step 3: Result / Download -->
+      <section id="result-section" class="glass-panel" style="display: none;">
+        <h3>✅ Seu Story está pronto!</h3>
+        <div class="result-actions">
+          <button class="btn-action btn-download" id="btn-download">
+            ⬇️ Salvar no celular
+          </button>
+          <button class="btn-action btn-share" id="btn-share" style="display: none;">
+            📤 Compartilhar
+          </button>
+        </div>
+        
+        <div class="instructions">
+          <p>Agora é só salvar e publicar no seu Story do Instagram.</p>
+          <p>Marque os perfis oficiais e compartilhe:</p>
+          <p><a href="#" id="instagram-link" target="_blank" rel="noopener">@perfil</a></p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Norte de Minas em Ação &copy; 2026</p>
+      <p>Conteúdo eleitoral</p>
+    </footer>
+  </div>
+
+  <script src="src/config.js"></script>
+  <script src="src/frames.js"></script>
+  <script src="src/editor.js"></script>
+  <script src="src/download.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>
