@@ -21,10 +21,8 @@ function generateFinalImage() {
   document.getElementById('result-section').style.display = 'block';
   document.getElementById('result-section').scrollIntoView({ behavior: 'smooth' });
 
-  // Update instagram instruction link
-  const instaLink = document.getElementById('instagram-link');
-  instaLink.href = frameConfig.instagram;
-  instaLink.textContent = frameConfig.instagram.replace('https://www.instagram.com/', '@').replace(/\//g, '');
+  // Update instagram instruction link removed since we hardcoded both in HTML
+
 
   setupDownloadButtons(dataUrl, filename);
 }
